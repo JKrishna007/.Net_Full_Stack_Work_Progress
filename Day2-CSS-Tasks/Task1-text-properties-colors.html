@@ -1,0 +1,166 @@
+<!--Task 2: CSS Text Properties & Color Values
+Objective
+Create a simple Student Profile webpage and apply CSS text properties and different color values.
+
+Requirements
+Create a new HTML page and demonstrate:
+
+color
+background-color
+font-family
+font-size
+font-weight
+font-style
+text-align
+text-decoration
+text-transform
+letter-spacing
+word-spacing
+text-shadow
+Color Values
+Use different elements to demonstrate:
+
+Color Name
+HEX
+RGB
+RGBA
+HSL
+HSLA
+Content
+Include:
+
+Student Name
+About Student
+Technical Skills
+Courses
+Contact Information -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task1</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #a26464b9;
+            color: #333;
+            margin: 20px;
+        }
+
+        h1 {
+            color: skyblue; /* Color Name */
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            color: #FF5733; /* HEX */
+            font-size: 1.5em;
+            text-decoration: underline;
+        }
+
+        p, li {
+            font-size: 1em;
+            line-height: 1.6;
+        }
+
+        #about {
+            background-color: rgba(255, 255, 255, 0.8); /* RGBA */
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        #skills {
+            list-style-type: none;
+            background-color: hsl(210, 50%, 90%); /* HSL */
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        #courses {
+            list-style-type: none;
+            background-color: hsla(120, 60%, 80%, 0.7); /* HSLA */
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        #contact {
+            background-color: #e0e0e0; /* Color Name */
+            padding: 10px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>BANTU JASWANTH KRISHNA</h1>
+
+    <h2>About Student</h2>
+
+    <p id="about">
+        🎓 Final-year B.Tech Information Technology student <br>
+
+        💡 Interested in Java and Full Stack Development <br>
+
+        🌱 Continuously learning and improving my technical skills <br>
+
+        🚀 Experienced in developing academic and internship projects <br>
+
+        🤝 Interested in collaborating on software development projects.
+    </p>
+
+    <hr>
+
+    <h2>Technical Skills</h2>
+
+    <ol id="skills" type="1">
+
+        <li>Programming: Java, Python, SQL</li>
+
+        <li>Frontend: HTML5, CSS3, JavaScript, React.js</li>
+
+        <li>Backend & Database: MySQL, MongoDB, REST APIs</li>
+
+        <li>Tools: Git, GitHub, VS Code</li>
+
+    </ol>
+
+    <hr>
+
+    <h2>Courses</h2>
+
+    <ul id="courses">
+
+        <li>Web Development</li>
+
+        <li>Java Full Stack Development</li>
+
+        <li>Database Management System</li>
+
+        <li>Software Engineering</li>
+
+    </ul>
+
+    <hr>
+
+
+    <h2>Contact Information</h2>
+
+    <p id="contact">
+
+        📧 Email: jaswanth@gmail.com <br>
+
+        📞 Phone: 7382828282 <br>
+
+        📍 Location: Eluru, Andhra Pradesh
+
+    </p>
+
+    <hr>
+
+</body>
+</html>
