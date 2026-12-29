@@ -1,0 +1,131 @@
+<!--Objective
+Create a single multimedia webpage demonstrating HTML images, audio, video, YouTube videos, and Google Maps.
+
+Requirements
+Create a new HTML page for Task 4.
+
+Design the page as a Multimedia Gallery / Entertainment Page with multiple sections.
+
+Section 1: Image & Audio Section
+Create a section containing multiple songs.
+
+For each song:
+
+Display the song-related image.
+Display the song title.
+Add an HTML <audio> element.
+Enable audio controls so the user can play/pause the audio.
+The structure should be similar to a simple music application:
+
+Song Image
+Song Title
+[ Audio Controls ]
+You can use the concept of applications such as Spotify as inspiration, but do not need to recreate Spotify's design.
+
+Section 2: Video Section
+Create a separate section containing HTML videos.
+
+For each video:
+
+Display a video using the <video> tag.
+Enable video controls.
+Provide appropriate video attributes such as controls.
+Include multiple videos if possible.
+Example:
+
+Video Title
+[ Video Player ]
+Section 3: YouTube Videos
+Create another section for YouTube videos.
+
+Requirements:
+
+Embed multiple YouTube videos.
+Use the HTML <iframe> tag.
+Display the videos directly on the webpage.
+Give each video an appropriate title.
+Example:
+
+YouTube Video 1
+[ Embedded YouTube Video ]
+
+YouTube Video 2
+[ Embedded YouTube Video ]
+Section 4: Google Maps
+Create a separate Google Maps section.
+
+Requirements:
+
+Embed a Google Map using an <iframe>.
+Display a meaningful location such as:
+College
+Training center
+City
+Tourist location
+Add an appropriate heading for the map section.
+Example:
+
+Our Location
+[ Embedded Google Map ]
+Overall Page Structure
+Multimedia Webpage
+        │
+        ├── Image & Audio Section
+        │       ├── Song Image
+        │       ├── Song Title
+        │       └── Audio Controls
+        │
+        ├── Video Section
+        │       └── HTML Video Player
+        │
+        ├── YouTube Section
+        │       └── Embedded YouTube Videos
+        │
+        └── Google Maps Section
+                └── Embedded Google Map
+Expected Outcome
+Create one complete HTML webpage that demonstrates how different types of multimedia and external content can be embedded using HTML.-->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task4</title>
+</head>
+<body>
+    <h1>Multimedia Gallery</h1>
+    <hr>
+    <div>
+        <h1 align="centre">IMAGE AND AUDIO SECTION</h1>
+        <h3>MARVEL ANTHEM</h3>
+        <img align="centre" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkKsmU0UQNVzZ8zQeYhi-Iaep4PQxiKenDxmURGLHUMw&s" height="250" width="400" alt="marvel anthem">
+        <br>
+        <audio controls>
+            <source src="Marvel Anthem _ Telugu _ A.R.Rahman.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+    <hr>
+    <div>
+        <h1 align="centre">VIDEO SECTION</h1>
+        <h3>MARVEL TRAILER</h3>
+        <video  height="300" controls>
+            <source src="Avengers_ Doomsday _ Final Trailer Telugu _ In Cinemas December 17.mp4" type="video/mp4">
+        </video>
+    </div>
+    <hr>
+    <div>
+        <h1 align="centre">YOUTUBE VIDEO SECTION</h1>
+        <h3>MARVEL TRAILER</h3>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/6ZfuNTqbHE8"  allowfullscreen></iframe>
+    </div>
+    <hr>
+    <div>
+        <h1 align="centre">GOOGLE MAPS SECTION</h1>
+        <h3>OUR LOCATION</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3828.4509460444924!2d81.04038655757907!3d16.35097514276888!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a361d8f5c8ef751%3A0x3056401791caf216!2sSeshadri%20Rao%20Gudlavalleru%20Engineering%20College!5e0!3m2!1sen!2sin!4v1796836740411!5m2!1sen!2sin" width="600" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+</body>
+</html>
