@@ -1,0 +1,253 @@
+<!--Task: Design a Responsive Personal Portfolio Webpage
+Objective
+Create a responsive personal portfolio webpage using HTML and CSS. Apply all the CSS properties covered in the classroom sessions.
+
+Requirements
+Create a webpage containing the following sections:
+
+1. Header Section
+
+Display your name and navigation menu.
+Use Flexbox to align navigation items.
+Apply background color and padding.
+2. Profile Section
+
+Display your profile image and introduction.
+Apply border, border-radius and box-shadow.
+Use font properties to style the content.
+3. Skills Section
+
+Display at least 6 technical skills.
+Use CSS Grid to arrange the skills.
+Apply different background colors and borders.
+4. Projects Section
+
+Display at least 3 project cards.
+Apply margin, padding, border and box-shadow.
+Use transform properties to create hover effects.
+5. Achievements Section
+
+Display at least 3 achievements.
+Apply different font styles and background properties.
+Use overflow properties wherever required.
+6. Contact Section
+
+Display email, phone number and social media links.
+Use Flexbox for alignment.
+Apply suitable background and font properties.
+CSS Concepts to Implement
+Your webpage must demonstrate the following concepts:
+
+Text Overflow: overflow, overflow-x, overflow-y
+Font Properties: font-style, font-weight, font-size, font-family
+Box Model: content, padding, border, margin
+Border Properties: border-style, border-color, border-width, border-radius
+Box Shadow: box-shadow
+Background Properties: background-color, background-image, background-position, background-repeat, background-attachment, background-size
+Display Properties: block, inline, none, flex, grid
+Flexbox: flex-direction, flex-wrap, justify-content, align-items, flex-grow, flex-shrink
+Grid: grid-template-columns, grid-template-rows, row-gap, column-gap
+Transform: translate, scale, skew, rotate
+Animations: Create at least one animation using @keyframes.
+Position: Demonstrate static, relative, absolute, fixed, sticky.
+Responsive Design: Use @media screen to make the webpage responsive.
+Additional Instructions
+Use external CSS.
+Do not use Bootstrap, Tailwind CSS or any CSS frameworks.
+Use proper class names for every section.
+Maintain a clean and professional UI.
+Make the webpage responsive for mobile, tablet and desktop screens.
+Use hover effects on buttons and project cards.
+Any Expected Output
+krishna's Portfolio
+
+Personal Portfolio Website Design | Landing page by Quadiz on Dribbble
+
+Personal Website Landing page :: Behance
+-->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaswanth Krishna | Portfolio</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <h1>Jaswanth Krishna</h1>
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="#profile">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Profile Section -->
+    <section id="profile" class="profile">
+
+        <div class="profile-image">
+            <img src="profile.png" alt="Jaswanth Krishna">
+        </div>
+
+        <div class="profile-content">
+            <h2>Hello, I'm <span>Jaswanth Krishna</span></h2>
+
+            <h3>Information Technology Student</h3>
+
+            <p>
+                I am a passionate Information Technology student
+                interested in web development, programming and
+                emerging technologies. I enjoy learning new skills
+                and developing creative solutions to real-world problems.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+
+        <h2>My Technical Skills</h2>
+
+        <div class="skills-grid">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Java</div>
+            <div class="skill">Python</div>
+            <div class="skill">SQL</div>
+            <div class="skill">React</div>
+            <div class="skill">Spring Boot</div>
+        </div>
+
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+
+        <h2>My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <h3>CleanTech</h3>
+
+                <p>
+                    A waste management classification system
+                    using transfer learning to classify waste
+                    into recyclable, non-recyclable and biodegradable.
+                </p>
+
+                <span>Python | Flask | HTML | CSS</span>
+            </div>
+
+            <div class="project-card">
+                <h3>TripGenie</h3>
+
+                <p>
+                    A smart travel planning application that
+                    generates personalized travel itineraries
+                    based on budget, interests and preferences.
+                </p>
+
+                <span>Java | Spring Boot | Android | MySQL</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+
+                <p>
+                    A personal responsive portfolio website
+                    developed to showcase my skills, projects,
+                    achievements and contact information.
+                </p>
+
+                <span>HTML | CSS | JavaScript</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements section">
+
+        <h2>Achievements & Education</h2>
+
+        <div class="achievement-container">
+
+            <div class="achievement">
+                <h3>Academic Achievement</h3>
+                <p>Completed Intermediate with 93.6% marks.</p>
+            </div>
+
+            <div class="achievement">
+                <h3>Technical Development</h3>
+                <p>Developed CleanTech waste classification project.</p>
+            </div>
+
+            <div class="achievement">
+                <h3>Current Education</h3>
+                <p>
+                    Pursuing Bachelor's degree in Information Technology.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+        <h2>Get In Touch</h2>
+
+        <div class="contact-container">
+
+            <p>
+                Email:
+                <a href="mailto:jaswanth007b@gmail.com">
+                    jaswanth007b@gmail.com
+                </a>
+            </p>
+
+            <p>Phone: +91 7382828282</p>
+
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/jaswanth-krishna-bantu-78349b345/" target="_blank">
+                    LinkedIn
+                </a>
+
+                <a href="https://github.com/JKrishna007/" target="_blank">
+                    GitHub
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Jaswanth Krishna | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
